@@ -221,3 +221,6 @@ __marimo__/
 
 data/
 data.zip
+
+*.onnx
+*.onnx.data
